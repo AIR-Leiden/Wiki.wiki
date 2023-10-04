@@ -4,6 +4,8 @@ Welcome to the page that will not host all the answers to your questions, but ho
 We try to collect common issues here, and some of the resources that you can use to solve them. In case your issue is **not** listed, please reach out on Discord to find some help.
 
 # I don't know the IP of my robot
-This is a common issue, since we are using `wlan 3`, which assigns dynamic IP addresses to our robots. The best way to move forward is to connect your robot through HDMI, and check the IP locally with `ifconfig`. 
+The robots are connected to `wlan 3`, which assigns static hostnames to our robots. In case you cannot connect to the robot, please make sure you are connected to the same network, and that the robot is turned on. If you still cannot access the robot, look into connecting directly to the robot, or send a message on Discord.
 
-Alternatively, if you know the robot's MAC address, you can use `arp-scan` to find it.
+# I want to install a new package/software
+You are allowed to install new Python packages, but make sure you work in [virtual environments](https://virtualenv.pypa.io/en/latest/user_guide.html)! Only by exception we will allow the installation of new software packages, please reach out to the organizers before installing. 
+ 
